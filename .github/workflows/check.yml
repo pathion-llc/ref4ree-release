@@ -55,9 +55,9 @@ jobs:
         # It then looks for a newer release the owner approved on his own device, and runs that one instead; one he
         # did not approve never runs.
         env:
-          RELEASE: "v2026.12.18-6756247"
-          SOURCE: "67562476e777635e5c1bbc71d0ae91bd2c795685"
-          FINGERPRINT: "fc568f06ff9662ebc0a39a134bb39e2831b3d38189899fd567ed21372607a901"
+          RELEASE: "v2026.12.18-04f6117"
+          SOURCE: "04f6117e0314cd1cdee2405fe3eb280d27306002"
+          FINGERPRINT: "fb69a6b176c49470e5fe7847fcc7a5aeadde384631f97bf89356eb6e117fe56e"
           REF4REE_ALLOWED_SIGNERS: ${{ vars.REF4REE_ALLOWED_SIGNERS }}
           REF4REE_LICENCE: ${{ secrets.REF4REE_LICENCE }}
         run: |
