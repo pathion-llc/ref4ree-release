@@ -32,7 +32,7 @@ jobs:
     # a branch of the project is judged once, on push; a pull request runs it only when it comes from a fork, whose
     # commits never reach the project by push
     if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name != github.repository
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,9 +55,9 @@ jobs:
         # It then looks for a newer release the owner approved on his own device, and runs that one instead; one he
         # did not approve never runs.
         env:
-          RELEASE: "v2026.12.18-7329f59"
-          SOURCE: "7329f5942ee994bd13764fc54fa642862aeb498c"
-          FINGERPRINT: "f7b4e9ffb8c7c086f64723abc3c74aad9d2c3a01a37184435873cf1975189077"
+          RELEASE: "v2026.12.19-1969255"
+          SOURCE: "19692550b3ed680606054513399421ac1716b273"
+          FINGERPRINT: "16aea5096d36f75975d63fd38427faea38e71803ac58679703cb18f01583e151"
           REF4REE_ALLOWED_SIGNERS: ${{ vars.REF4REE_ALLOWED_SIGNERS }}
           REF4REE_LICENCE: ${{ secrets.REF4REE_LICENCE }}
         run: |
